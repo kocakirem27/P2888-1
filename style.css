@@ -1,0 +1,88 @@
+body {
+    background-color: #1e1e2e; /* Koyu arka plan */
+    color: white;
+    font-family: sans-serif;
+}
+
+/* Kart tasarımı */
+.custom-card {
+    background-color: #2d2f40;
+    border-radius: 10px;
+    overflow: hidden; /* Köşelerden taşmasın */
+    height: 100%; /* Kartlar eşit boyda olsun */
+    border: 1px solid #444;
+}
+
+/* Kartın üst kısmı (Mavi alan) */
+.card-header-custom {
+    background-color: #3a8dde;
+    padding: 20px;
+    text-align: center;
+}
+
+.user-avatar {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Ortadaki butonların olduğu yer */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+.icon-btn {
+    background: none;
+    border: 1px solid #666;
+    color: #aaa;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Aktif olan butonu parlak yap */
+.icon-btn.active {
+    background-color: #e14eca; /* Pembe */
+    color: white;
+    border-color: #e14eca;
+}
+
+/* İçerik alanı */
+.info-content {
+    padding: 20px;
+    min-height: 130px; /* Kart boyu zıplamasın diye */
+}
+
+/* Bilgi kutuları varsayılan olarak gizli */
+.info-tab {
+    display: none;
+}
+
+/* Javascript ile bu sınıf eklenince görünecek */
+.show {
+    display: block;
+}
+
+.info-label {
+    color: #e14eca;
+    font-weight: bold;
+}
+
+/* En alttaki post butonu */
+.go-posts-btn {
+    display: block;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    margin-top: auto; /* En alta itmek için */
+}
+
+.go-posts-btn:hover {
+    background-color: #555;
+}
